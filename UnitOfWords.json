@@ -1,864 +1,1100 @@
 {
-    "EnglishWords": [
+    "EnglishWords" : [
         {
-            "hun": "házgyári ház / tömbház",
-            "en": "block of flats"
+            "hun" : "művészeti tárgyak: rajz, ének-zene, tánc és mozgáskultúra",
+            "en" : "Art"
         },
         {
-            "hun": "egyszintes ház",
-            "en": "bungalow"
+            "hun" : "biológia",
+            "en" : "Biology"
         },
         {
-            "hun": "vidéki ház, vendégház",
-            "en": "cottage"
+            "hun" : "vállalati gazdálkodás",
+            "en" : "Business Administration"
         },
         {
-            "hun": "családi ház",
-            "en": "detached house"
+            "hun" : "üzleti tanulmányok",
+            "en" : "Business Studies"
         },
         {
-            "hun": "parasztház, tanya",
-            "en": "farmhouse"
+            "hun" : "kémia",
+            "en" : "Chemistry"
         },
         {
-            "hun": "lakás/apartman",
-            "en": "flat/apartment"
+            "hun" : "állampolgári ismeretek",
+            "en" : "Civic Education"
         },
         {
-            "hun": "stúdiólakás, bérlakás",
-            "en": "maisonette"
+            "hun" : "angol nyelv",
+            "en" : "English"
         },
         {
-            "hun": "emeletes ház",
-            "en": "multi-storey house"
+            "hun" : "idegen nyelvek",
+            "en" : "foreign languages"
         },
         {
-            "hun": "garzonlakás",
-            "en": "one room flat/bedsit/bedsitter"
+            "hun" : "földrajz",
+            "en" : "Geography"
         },
         {
-            "hun": "ikerház",
-            "en": "semi-detached house"
+            "hun" : "történelem",
+            "en" : "History"
         },
         {
-            "hun": "felhőkarcoló",
-            "en": "skyscraper"
+            "hun" : "informatika",
+            "en" : "ICT"
         },
         {
-            "hun": "nyaraló, kerti lak",
-            "en": "summer house"
+            "hun" : "matematika",
+            "en" : "Mathematics"
         },
         {
-            "hun": "tízemeletes ház",
-            "en": "ten-storey block"
+            "hun" : "matek",
+            "en" : "Maths"
         },
         {
-            "hun": "sorház",
-            "en": "terraced house"
+            "hun" : "ének-zene",
+            "en" : "Music"
         },
         {
-            "hun": "háromszobás lakás",
-            "en": "three-room flat"
+            "hun" : "testnevelés",
+            "en" : "PE"
         },
         {
-            "hun": "toronyház",
-            "en": "tower block"
+            "hun" : "fizika",
+            "en" : "Physics"
         },
         {
-            "hun": "kétemeletes ház",
-            "en": "two-storey house"
+            "hun" : "hittan",
+            "en" : "Religious Education"
         },
         {
-            "hun": "megfizethető",
-            "en": "affordable"
+            "hun" : "természettudományos tantárgyak",
+            "en" : "Science"
         },
         {
-            "hun": "levegős",
-            "en": "airy"
+            "hun" : "bennlakásos iskola",
+            "en" : "boarding school"
         },
         {
-            "hun": "stílbútor, antik bútor",
-            "en": "antique furniture"
+            "hun" : "főiskola",
+            "en" : "college"
         },
         {
-            "hun": "zsúfolt",
-            "en": "cluttered"
+            "hun" : "távoktatás",
+            "en" : "distance learning"
         },
         {
-            "hun": "megfelelő/kényelmes",
-            "en": "convenient/comfortable"
+            "hun" : "e-learning",
+            "en" : "e-learning"
         },
         {
-            "hun": "lakályos",
-            "en": "cosy"
+            "hun" : "esti tagozat",
+            "en" : "evening classes"
         },
         {
-            "hun": "nyirkos",
-            "en": "damp"
+            "hun" : "otthonoktatás, iskolai kereteken kívüli otthoni tanulás",
+            "en" : "homeschooling"
         },
         {
-            "hun": "külső/belső",
-            "en": "exterior/interior"
+            "hun" : "műegyetem",
+            "en" : "institute of technology"
         },
         {
-            "hun": "rendeltetésszerű",
-            "en": "functional"
+            "hun" : "műszaki főiskola",
+            "en" : "polytechnic"
         },
         {
-            "hun": "személytelen",
-            "en": "impersonal"
+            "hun" : "nyelviskola",
+            "en" : "language school"
         },
         {
-            "hun": "jó/rossz állapotú",
-            "en": "in good/bad condition"
+            "hun" : "a középiskola alsó évfolyamai",
+            "en" : "lower secondary school (BrE)"
         },
         {
-            "hun": "tele van zsúfolva (holmikkal)",
-            "en": "littered (with things)"
+            "hun" : "a középiskola alsó évfolyamai",
+            "en" : "junior high school (AmE)"
         },
         {
-            "hun": "fényűző",
-            "en": "luxurious"
+            "hun" : "óvoda",
+            "en" : "nursery school (BrE)"
         },
         {
-            "hun": "rendetlen",
-            "en": "messy"
+            "hun" : "óvoda",
+            "en" : "kindergarten (AmE)"
         },
         {
-            "hun": "modern",
-            "en": "modern"
+            "hun" : "rendőr akadémia",
+            "en" : "police academy"
         },
         {
-            "hun": "szépen berendezett",
-            "en": "nicely-decorated"
+            "hun" : "katonai akadémia",
+            "en" : "military academy"
         },
         {
-            "hun": "egyterű",
-            "en": "open-plan"
+            "hun" : "általános iskola",
+            "en" : "primary school (BrE)"
         },
         {
-            "hun": "békés, nyugodt",
-            "en": "peaceful"
+            "hun" : "általános iskola",
+            "en" : "elementary school (AmE)"
         },
         {
-            "hun": "festői szépségű",
-            "en": "picturesque"
+            "hun" : "magániskola",
+            "en" : "private school"
         },
         {
-            "hun": "elkelő helyen",
-            "en": "prime location"
+            "hun" : "középiskola",
+            "en" : "secondary school (BrE)"
         },
         {
-            "hun": "lakónegyed",
-            "en": "residential area"
+            "hun" : "középiskola",
+            "en" : "high school (AmE)"
         },
         {
-            "hun": "lepusztult",
-            "en": "run-down"
+            "hun" : "állami iskola",
+            "en" : "state school (BrE)"
         },
         {
-            "hun": "hangszigetelt",
-            "en": "soundproof"
+            "hun" : "állami iskola",
+            "en" : "public school (AmE)"
         },
         {
-            "hun": "tágas/nagy",
-            "en": "spacious/large"
+            "hun" : "műszaki szakközépiskola, melyet valamelyik egyetem szponzorál",
+            "en" : "university technical college (UTC)"
         },
         {
-            "hun": "gyéren bútorozott",
-            "en": "sparsely furnished"
+            "hun" : "egyetem",
+            "en" : "university"
         },
         {
-            "hun": "kertvárosi környék",
-            "en": "suburban neighbourhood"
+            "hun" : "szakiskola",
+            "en" : "vocational school"
         },
         {
-            "hun": "napos",
-            "en": "sunny"
+            "hun" : "hozzáértő",
+            "en" : "competent"
         },
         {
-            "hun": "pici, apró",
-            "en": "tiny"
+            "hun" : "nem hozzáértő",
+            "en" : "incompetent"
         },
         {
-            "hun": "bútorozott/bútorozatlan",
-            "en": "(un)furnished"
+            "hun" : "törekvő, becsvágyó",
+            "en" : "ambitious"
         },
         {
-            "hun": "üdvözlő, barátságos",
-            "en": "welcoming"
+            "hun" : "kreatív",
+            "en" : "creative"
         },
         {
-            "hun": "jól felszerelt",
-            "en": "well-equipped"
+            "hun" : "igényes, megerőltető",
+            "en" : "demanding"
         },
         {
-            "hun": "gondozott/jól karbantartott",
-            "en": "well-kept/well-maintained"
+            "hun" : "sportszerű, igazságos, pártatlan",
+            "en" : "fair"
         },
         {
-            "hun": "tóra néző",
-            "en": "with a view of the lake"
+            "hun" : "sportszerűtlen, igazságtalan",
+            "en" : "unfair"
         },
         {
-            "hun": "az ablakok forgalmas utcára néznek",
-            "en": "with windows overlooking a busy street"
+            "hun" : "rendetlen",
+            "en" : "messy"
         },
         {
-            "hun": "gyalog/autóval elérhető távolságon belül",
-            "en": "within walking/driving distance of..."
+            "hun" : "motivált",
+            "en" : "motivated"
         },
         {
-            "hun": "padlás, padlásszoba",
-            "en": "attic"
+            "hun" : "motiváló",
+            "en" : "motivating"
         },
         {
-            "hun": "erkély",
-            "en": "balcony"
+            "hun" : "körültekintő, előrelátó",
+            "en" : "organised"
         },
         {
-            "hun": "alagsor",
-            "en": "basement"
+            "hun" : "türelmes",
+            "en" : "patient"
         },
         {
-            "hun": "fürdőszoba",
-            "en": "bathroom"
+            "hun" : "pontos",
+            "en" : "punctual"
         },
         {
-            "hun": "hálószoba",
-            "en": "bedroom"
+            "hun" : "öntudatos",
+            "en" : "self-conscious"
         },
         {
-            "hun": "mennyezet",
-            "en": "ceiling"
+            "hun" : "szigorú",
+            "en" : "strict"
         },
         {
-            "hun": "gyerekszoba",
-            "en": "child's/children's room"
+            "hun" : "módszeres",
+            "en" : "systematic"
         },
         {
-            "hun": "folyosó",
-            "en": "corridor"
+            "hun" : "megértő",
+            "en" : "understanding"
         },
         {
-            "hun": "ebédlő",
-            "en": "dining room"
+            "hun" : "új tanítási módszerek",
+            "en" : "new teaching methods"
         },
         {
-            "hun": "alsó szint (kétszintes házban)",
-            "en": "downstairs"
+            "hun" : "modern tanítási módszerek",
+            "en" : "modern teaching methods"
         },
         {
-            "hun": "bejáró, kocsifeljáró",
-            "en": "drive"
+            "hun" : "órarend",
+            "en" : "timetable"
         },
         {
-            "hun": "fürdőszobás",
-            "en": "en suite (bathroom)"
+            "hun" : "órarend",
+            "en" : "school timetable"
         },
         {
-            "hun": "kerítés",
-            "en": "fence"
+            "hun" : "hiányzás",
+            "en" : "absence"
         },
         {
-            "hun": "emelet, padló",
-            "en": "floor"
+            "hun" : "széleskörű oktatás",
+            "en" : "all-round education"
         },
         {
-            "hun": "garázs",
-            "en": "garage"
+            "hun" : "mindenre kiterjedő oktatás",
+            "en" : "all-round education"
         },
         {
-            "hun": "kert",
-            "en": "garden"
+            "hun" : "órákra jár",
+            "en" : "attend lessons"
         },
         {
-            "hun": "földszint",
-            "en": "ground floor"
+            "hun" : "órákra jár",
+            "en" : "attend classes"
         },
         {
-            "hun": "vendégszoba",
-            "en": "guest/spare room"
+            "hun" : "jelenlét",
+            "en" : "attendance"
         },
         {
-            "hun": "előszoba",
-            "en": "hall"
+            "hun" : "koncentrálóképesség időtartama",
+            "en" : "attention span"
         },
         {
-            "hun": "konyha",
-            "en": "kitchen"
+            "hun" : "mindent tudónak lenni",
+            "en" : "be a know-it-all"
         },
         {
-            "hun": "pázsit",
-            "en": "lawn"
+            "hun" : "természetes tehetség",
+            "en" : "be a natural talent"
         },
         {
-            "hun": "felvonó/lift",
-            "en": "lift"
+            "hun" : "színjeles tanuló",
+            "en" : "be a straight A student"
         },
         {
-            "hun": "galéria, loft",
-            "en": "loft"
+            "hun" : "kizárják az iskolából",
+            "en" : "be expelled from school"
         },
         {
-            "hun": "trottuár / járda",
-            "en": "pavement"
+            "hun" : "jelen van",
+            "en" : "be present"
         },
         {
-            "hun": "tornác",
-            "en": "porch"
+            "hun" : "hiányzik",
+            "en" : "be absent"
         },
         {
-            "hun": "tető",
-            "en": "roof"
+            "hun" : "könyvmoly",
+            "en" : "bookworm"
         },
         {
-            "hun": "nappali",
-            "en": "sitting/living room"
+            "hun" : "növeli valakinek a bizalmát",
+            "en" : "boost sb's confidence"
         },
         {
-            "hun": "lépcső",
-            "en": "stairs"
+            "hun" : "ötletbörze",
+            "en" : "brainstorming"
         },
         {
-            "hun": "dolgozószoba",
-            "en": "study"
+            "hun" : "szélesíti a látókörét",
+            "en" : "broaden one's horizons"
         },
         {
-            "hun": "felső szint",
-            "en": "upstairs"
+            "hun" : "bővíti a tudását",
+            "en" : "broaden one's knowledge"
         },
         {
-            "hun": "háztartási helyiség",
-            "en": "utility room"
+            "hun" : "pályaválasztási tanácsadó",
+            "en" : "careers advisor"
         },
         {
-            "hun": "roló, reluxa / redőny, spaletta",
-            "en": "blind/shutter"
+            "hun" : "bizonyítvány",
+            "en" : "certificate"
         },
         {
-            "hun": "riasztó",
-            "en": "burglar alarm"
+            "hun" : "csal a vizsgán",
+            "en" : "cheat in the exam"
         },
         {
-            "hun": "szőnyeg",
-            "en": "carpet"
+            "hun" : "osztályfőnök",
+            "en" : "class tutor"
         },
         {
-            "hun": "központi fűtés",
-            "en": "central heating"
+            "hun" : "verseny",
+            "en" : "competition"
         },
         {
-            "hun": "függöny",
-            "en": "curtain"
+            "hun" : "versenyez",
+            "en" : "compete"
         },
         {
-            "hun": "csengő",
-            "en": "doorbell"
+            "hun" : "teljesít egy feladatot",
+            "en" : "complete an assignment"
         },
         {
-            "hun": "lábtörlő",
-            "en": "doormat"
+            "hun" : "koncentrál",
+            "en" : "concentrate"
         },
         {
-            "hun": "bárszekrény",
-            "en": "drinks/cocktail cabinet"
+            "hun" : "koncentrálás",
+            "en" : "concentration"
         },
         {
-            "hun": "padlószőnyeg",
-            "en": "fitted carpet"
+            "hun" : "egész éjjel magol egy dolgozatra",
+            "en" : "cram all night for a test"
         },
         {
-            "hun": "házi telefon",
-            "en": "intercom"
+            "hun" : "egész éjjel magol egy vizsgára",
+            "en" : "cram all night before an exam"
         },
         {
-            "hun": "levélszekrény",
-            "en": "letter box"
+            "hun" : "tanterv",
+            "en" : "curriculum"
         },
         {
-            "hun": "dísztárgy",
-            "en": "ornament"
+            "hun" : "fejleszti a döntéshozó készségét",
+            "en" : "develop decision-making skills"
         },
         {
-            "hun": "konnektor",
-            "en": "plug"
+            "hun" : "fejleszti a problémamegoldó készségét",
+            "en" : "develop problem-solving skills"
         },
         {
-            "hun": "szaniter szerelvények",
-            "en": "plumbing"
+            "hun" : "fejleszti az interperszonális készségét",
+            "en" : "develop interpersonal skills"
         },
         {
-            "hun": "cserepes növény",
-            "en": "pot plant"
+            "hun" : "kötelező viselet; öltözetre vonatkozó szabályok, előírások",
+            "en" : "dress code"
         },
         {
-            "hun": "radiátor, fűtőtest",
-            "en": "radiator"
+            "hun" : "diszlexia",
+            "en" : "dyslexia"
         },
         {
-            "hun": "rongyszőnyeg / futószőnyeg",
-            "en": "rug"
+            "hun" : "felhatalmazza az oktatáson keresztül",
+            "en" : "empower through education"
         },
         {
-            "hun": "polc",
-            "en": "shelf"
+            "hun" : "beiratkozik egy intézménybe; felvételt nyer egy intézménybe",
+            "en" : "enrol at an institution"
         },
         {
-            "hun": "csempe",
-            "en": "tile"
+            "hun" : "beiratkozik egy tanfolyamra; felvételt nyer egy intézménybe",
+            "en" : "enrol on a course"
         },
         {
-            "hun": "porszívó",
-            "en": "vacuum cleaner/hoover"
+            "hun" : "felvétel, beiratkozás",
+            "en" : "enrolment"
         },
         {
-            "hun": "tapéta",
-            "en": "wallpaper"
+            "hun" : "kitűnik, kiemelkedik",
+            "en" : "excel"
         },
         {
-            "hun": "fürdőkád",
-            "en": "bath(tub)"
+            "hun" : "szakkörök, tanterven kívüli iskolai tevékenységek",
+            "en" : "extracurricular activities"
         },
         {
-            "hun": "szekrényke, üveges szekrény",
-            "en": "cabinet"
+            "hun" : "megbukik egy vizsgán",
+            "en" : "fail an exam"
         },
         {
-            "hun": "szennyeskosár",
-            "en": "laundry basket"
+            "hun" : "átmegy egy vizsgán",
+            "en" : "pass an exam"
         },
         {
-            "hun": "tükör",
-            "en": "mirror"
+            "hun" : "záróvizsga",
+            "en" : "final exam"
         },
         {
-            "hun": "zuhanyzó",
-            "en": "shower"
+            "hun" : "lyukasóra",
+            "en" : "free period"
         },
         {
-            "hun": "csap",
-            "en": "tap"
+            "hun" : "100 pontot kap egy vizsgán",
+            "en" : "get 100 marks in an exam"
         },
         {
-            "hun": "véce",
-            "en": "toilet"
+            "hun" : "ér el egy vizsgán",
+            "en" : "score 100 marks in an exam"
         },
         {
-            "hun": "mosdókagyló",
-            "en": "washbasin"
+            "hun" : "100 pontot kap egy teszten",
+            "en" : "get 100 marks in a test"
         },
         {
-            "hun": "mosógép",
-            "en": "washing machine"
+            "hun" : "ér el egy teszten",
+            "en" : "score 100 marks in a test"
         },
         {
-            "hun": "ágynemű",
-            "en": "bed linen"
+            "hun" : "csaláson kapják",
+            "en" : "get caught cheating"
         },
         {
-            "hun": "éjjeli szekrény",
-            "en": "bedside table"
+            "hun" : "jegyet kap",
+            "en" : "get marks"
         },
         {
-            "hun": "(beépített) ruhásszekrény",
-            "en": "(built in) wardrobe"
+            "hun" : "osztályzatot kap",
+            "en" : "get grades"
         },
         {
-            "hun": "ruhás polc",
-            "en": "clothes shelf"
+            "hun" : "izgul egy vizsga előtt",
+            "en" : "get nervous before an exam"
         },
         {
-            "hun": "matrac",
-            "en": "mattress"
+            "hun" : "izgul egy röpdolgozat előtt",
+            "en" : "get nervous before a test"
         },
         {
-            "hun": "párna",
-            "en": "pillow"
+            "hun" : "tehetséges diák",
+            "en" : "gifted student"
         },
         {
-            "hun": "egyszemélyes/franciaágy",
-            "en": "single/double bed"
+            "hun" : "tehetséges diák",
+            "en" : "talented student"
         },
         {
-            "hun": "tűzhely",
-            "en": "cooker"
+            "hun" : "a nyelve hegyén van a szó",
+            "en" : "have a word on the tip of one's tongue"
         },
         {
-            "hun": "mosogatógép",
-            "en": "dishwasher"
+            "hun" : "a nyelve hegyén van a válasz",
+            "en" : "have the answer on the tip of one's tongue"
         },
         {
-            "hun": "fagyasztó",
-            "en": "freezer"
+            "hun" : "rendelkezik általános iskolai végzettséggel",
+            "en" : "have primary education"
         },
         {
-            "hun": "hűtő",
-            "en": "fridge"
+            "hun" : "rendelkezik középiskolai végzettséggel",
+            "en" : "have secondary education"
         },
         {
-            "hun": "mikrohullámú sütő",
-            "en": "microwave oven"
+            "hun" : "rendelkezik felsőfokú végzettséggel",
+            "en" : "have higher education"
         },
         {
-            "hun": "mosogató",
-            "en": "sink"
+            "hun" : "rendelkezik szakiskolai végzettséggel",
+            "en" : "have vocational education"
         },
         {
-            "hun": "rozsdamentes készülékek",
-            "en": "stainless steel appliances"
+            "hun" : "van hová fejlődnie",
+            "en" : "have room for improvement"
         },
         {
-            "hun": "fali szekrény",
-            "en": "(wall) cupboard"
+            "hun" : "van javítanivalója",
+            "en" : "have room for improvement"
         },
         {
-            "hun": "fotel",
-            "en": "armchair"
+            "hun" : "magánórákra jár (kémiából)",
+            "en" : "have private lessons in (Chemistry)"
         },
         {
-            "hun": "könyvszekrény",
-            "en": "bookcase"
+            "hun" : "magas színvonalú oktatás",
+            "en" : "high standards of teaching"
         },
         {
-            "hun": "könyvespolc",
-            "en": "bookshelf"
+            "hun" : "interaktív tábla",
+            "en" : "interactive whiteboard"
         },
         {
-            "hun": "komód, fiókos szekrény",
-            "en": "chest of drawers"
+            "hun" : "kívülről megtanul",
+            "en" : "learn by heart"
         },
         {
-            "hun": "dohányzóasztal",
-            "en": "coffee table"
+            "hun" : "tanulási nehézségek",
+            "en" : "learning difficulties"
         },
         {
-            "hun": "párna, díszpárna",
-            "en": "cushion"
+            "hun" : "befejezi tanulmányait, leérettségizik",
+            "en" : "leave school"
         },
         {
-            "hun": "vitrin",
-            "en": "display cabinet"
+            "hun" : "műveltség",
+            "en" : "literacy"
         },
         {
-            "hun": "DVD lejátszó",
-            "en": "DVD player"
+            "hun" : "írástudatlanság",
+            "en" : "illiteracy"
         },
         {
-            "hun": "kandalló",
-            "en": "fireplace"
+            "hun" : "felnő valakinek az elvárásaihoz, beváltja a reményeket",
+            "en" : "live up to sb's expectations"
         },
         {
-            "hun": "síkképernyős tévé",
-            "en": "flat-screen TV"
+            "hun" : "hibázik",
+            "en" : "make mistakes"
         },
         {
-            "hun": "bútor, bútorzat",
-            "en": "furniture"
+            "hun" : "előrelép, halad",
+            "en" : "make progress"
         },
         {
-            "hun": "hintaszék",
-            "en": "rocking chair"
+            "hun" : "jelentős javulás",
+            "en" : "marked improvement"
         },
         {
-            "hun": "kanapé / sarokheverő",
-            "en": "sofa/(corner) couch"
+            "hun" : "memorizál",
+            "en" : "memorise"
         },
         {
-            "hun": "íróasztal",
-            "en": "desk"
+            "hun" : "próbavizsga",
+            "en" : "mock exam"
         },
         {
-            "hun": "forgószék",
-            "en": "swivel chair"
+            "hun" : "motiváció",
+            "en" : "motivation"
         },
         {
-            "hun": "papírkosár",
-            "en": "wastepaper basket"
+            "hun" : "számolni tudás",
+            "en" : "numeracy"
         },
         {
-            "hun": "bútort összeszerel/szétszed",
-            "en": "assemble/dismantle (a piece of furniture)"
+            "hun" : "egyéni mentorálás",
+            "en" : "one-to-one tutoring"
         },
         {
-            "hun": "kicserél egy villanykörtét",
-            "en": "change a light bulb"
+            "hun" : "konzultáció",
+            "en" : "one-to-one tutoring"
         },
         {
-            "hun": "kitakarít",
-            "en": "clean/tidy up"
+            "hun" : "szóbeli vizsga",
+            "en" : "oral exam"
         },
         {
-            "hun": "átalakít vmit vmi mássá",
-            "en": "convert sth into sth else"
+            "hun" : "szóbeli vizsga",
+            "en" : "spoken exam"
         },
         {
-            "hun": "kifest egy szobát",
-            "en": "decorate a room"
+            "hun" : "szülői értekezlet",
+            "en" : "parent-teacher meeting"
         },
         {
-            "hun": "barkácsolás, csináld magad",
-            "en": "DIY (Do It Yourself)"
+            "hun" : "részt vesz egy órán",
+            "en" : "participate in a lesson"
         },
         {
-            "hun": "házimunkát végez",
-            "en": "do (the) housework"
+            "hun" : "a következő osztályba lép",
+            "en" : "pass to the next class"
         },
         {
-            "hun": "karbantartást végez",
-            "en": "do maintenance work"
+            "hun" : "a következő évfolyamba lép",
+            "en" : "pass to the next class"
         },
         {
-            "hun": "elporol, törölget, portalanít",
-            "en": "dust"
+            "hun" : "kimagasló eredménnyel vizsgázik",
+            "en" : "pass with flying colours"
         },
         {
-            "hun": "kiüríti/bepakolja a mosogatógépet",
-            "en": "empty/load (the dishwasher)"
+            "hun" : "lóg az órákról",
+            "en" : "play truant"
         },
         {
-            "hun": "megszünteti a szivárgást",
-            "en": "fix a leak"
+            "hun" : "gyorsan tanul",
+            "en" : "quick learner"
         },
         {
-            "hun": "házfelújítás",
-            "en": "house renovation"
+            "hun" : "könnyen tanul",
+            "en" : "quick learner"
         },
         {
-            "hun": "beszerel (egy készüléket)",
-            "en": "install (an appliance)"
+            "hun" : "röpdolgozat",
+            "en" : "quick test"
         },
         {
-            "hun": "javít (kerítést / tetőt)",
-            "en": "mend (a fence / a roof)"
+            "hun" : "röpdolgozat",
+            "en" : "short test"
         },
         {
-            "hun": "beköltözik/kiköltözik",
-            "en": "move in/out"
+            "hun" : "évet ismétel",
+            "en" : "repeat a year"
         },
         {
-            "hun": "füvet nyír",
-            "en": "mow the lawn"
+            "hun" : "megismétel egy földrajz tesztet",
+            "en" : "resit a Geography test"
         },
         {
-            "hun": "átrendezi a bútort",
-            "en": "rearrange (the furniture)"
+            "hun" : "javító tesztet ír földrajzból",
+            "en" : "retake a Geography test"
         },
         {
-            "hun": "foltot eltávolít",
-            "en": "remove a stain"
+            "hun" : "átnézi az anyagot egy vizsgára",
+            "en" : "revise for an exam"
         },
         {
-            "hun": "felújít / rendbe hoz",
-            "en": "renovate / do up"
+            "hun" : "magolás, gépies tanulás",
+            "en" : "rote learning"
         },
         {
-            "hun": "megjavít",
-            "en": "repair"
+            "hun" : "valakinek a koncentrációja ingadozik",
+            "en" : "sb's concentration wavers"
         },
         {
-            "hun": "söpör/porszívóz/felmos",
-            "en": "sweep/vacuum/mop the floor"
+            "hun" : "iskolai közgyűlés",
+            "en" : "school assembly"
         },
         {
-            "hun": "kiadó lakás",
-            "en": "(a flat) to let"
+            "hun" : "iskolai értesítő, tanulmányi értesítő, bizonyítvány",
+            "en" : "school report"
         },
         {
-            "hun": "szállás",
-            "en": "accommodation"
+            "hun" : "érettségi",
+            "en" : "school-leaving exams"
         },
         {
-            "hun": "komfort, felszereltség",
-            "en": "amenities"
+            "hun" : "záró vizsgák",
+            "en" : "school-leaving exams"
         },
         {
-            "hun": "szűkös költségvetésből gazdálkodik",
-            "en": "be on a limited/tight budget"
+            "hun" : "kötelező olvasmányok",
+            "en" : "set books"
         },
         {
-            "hun": "közüzemi költségek",
-            "en": "cost of utilities"
+            "hun" : "hiányzik az órákról",
+            "en" : "skip lessons"
         },
         {
-            "hun": "Croydon kerület, körzet",
-            "en": "Croydon district"
+            "hun" : "hiányzik a tanításról",
+            "en" : "miss classes"
         },
         {
-            "hun": "kitakarít/megfőz/kivasal/elmosogat",
-            "en": "do the cleaning/cooking/ironing/washing-up"
+            "hun" : "gyógypedagógia",
+            "en" : "special needs education"
         },
         {
-            "hun": "villany/telefonszámla",
-            "en": "electricity/telephone bill"
+            "hun" : "diákcsere",
+            "en" : "student exchange"
         },
         {
-            "hun": "ingatlanügynök/ingatlanügynökség",
-            "en": "estate agent/agency"
+            "hun" : "szorgalmasan tanul",
+            "en" : "study hard"
         },
         {
-            "hun": "kilakoltat/kilakoltatás",
-            "en": "evict/eviction"
+            "hun" : "valamilyen tanfolyamra jár",
+            "en" : "take a course in"
         },
         {
-            "hun": "bérleti díjjal / jelzálog részlettel elmarad",
-            "en": "fall behind with the rent / mortgage instalments"
+            "hun" : "valamilyen tanfolyamra jár",
+            "en" : "do a course in"
         },
         {
-            "hun": "lakótárs/szobatárs",
-            "en": "flatmate/housemate"
+            "hun" : "vizsgázik",
+            "en" : "take an exam"
         },
         {
-            "hun": "eladó",
-            "en": "for sale"
+            "hun" : "vizsgázik",
+            "en" : "sit an exam"
         },
         {
-            "hun": "egy hónapos felmondási időt ad",
-            "en": "give (a month's) notice"
+            "hun" : "tanév",
+            "en" : "term"
         },
         {
-            "hun": "háztulajdonos",
-            "en": "homeowner"
+            "hun" : "tankönyv",
+            "en" : "textbook"
         },
         {
-            "hun": "lakótelep",
-            "en": "housing estate"
+            "hun" : "tankönyv",
+            "en" : "coursebook"
         },
         {
-            "hun": "A King utca 1. szám alatt az 1-es számú lakásban lakom.",
-            "en": "I live at 1 King Street, flat 1."
+            "hun" : "tudásszomj",
+            "en" : "thirst for knowledge"
         },
         {
-            "hun": "a központban",
-            "en": "in the centre"
+            "hun" : "vizuális tanuló",
+            "en" : "visual learner"
         },
         {
-            "hun": "a kertvárosban",
-            "en": "in the suburbs"
+            "hun" : "auditív tanuló",
+            "en" : "auditory learner"
         },
         {
-            "hun": "lakos/lakó/háztulajdonos",
-            "en": "inhabitant/resident/householder"
+            "hun" : "tanév",
+            "en" : "academic year"
         },
         {
-            "hun": "főbérlő",
-            "en": "landlord/landlady"
+            "hun" : "értékelés",
+            "en" : "assessment"
         },
         {
-            "hun": "az első / második emeleten lakik",
-            "en": "live on the first / second floor"
+            "hun" : "részt vesz az előadásokon",
+            "en" : "attend lectures"
         },
         {
-            "hun": "egy lakónegyedben található",
-            "en": "located in a residential area"
+            "hun" : "eljár az előadásokra",
+            "en" : "attend lectures"
         },
         {
-            "hun": "csökkenti/emeli a bérleti díjat",
-            "en": "lower/increase the rent"
+            "hun" : "BA (bölcsész alapképzési diploma)",
+            "en" : "BA (Bachelor of Arts degree)"
         },
         {
-            "hun": "szomszéd",
-            "en": "neighbour"
+            "hun" : "egyetemváros",
+            "en" : "campus"
         },
         {
-            "hun": "a földszinten",
-            "en": "on the ground floor"
+            "hun" : "egyetem / főiskola területe",
+            "en" : "campus"
         },
         {
-            "hun": "a peremvárosban",
-            "en": "on the outskirts"
+            "hun" : "kötelező tárgyak",
+            "en" : "compulsory classes"
         },
         {
-            "hun": "(magas/alacsony) bérleti díjat fizet",
-            "en": "pay (high/low) rent"
+            "hun" : "választható tárgyak",
+            "en" : "optional classes"
         },
         {
-            "hun": "előre fizet",
-            "en": "pay in advance"
+            "hun" : "határidő",
+            "en" : "deadline"
         },
         {
-            "hun": "kiegyenlíti a számlát",
-            "en": "pay the bills"
+            "hun" : "felvételi vizsga",
+            "en" : "entrance exam"
         },
         {
-            "hun": "előre kifizeti a teljes összeget",
-            "en": "pay up front"
+            "hun" : "vizsgáztató",
+            "en" : "examiner"
         },
         {
-            "hun": "havi / heti részletben fizet",
-            "en": "per month (p.m.) / per week (p.w.)"
+            "hun" : "visszacsatolás",
+            "en" : "feedback"
         },
         {
-            "hun": "letétbe helyez",
-            "en": "place a deposit"
+            "hun" : "jelzés",
+            "en" : "feedback"
         },
         {
-            "hun": "tulajdon, ingatlan",
-            "en": "property"
+            "hun" : "elsőrangú egyetem",
+            "en" : "first-rate university"
         },
         {
-            "hun": "piacra dob egy házat",
-            "en": "put a house on the market"
+            "hun" : "remek egyetem",
+            "en" : "top-notch university"
         },
         {
-            "hun": "ingatlan",
-            "en": "real estate"
+            "hun" : "halasztott tanév",
+            "en" : "gap year"
         },
         {
-            "hun": "csökkent/csökkentés",
-            "en": "reduce/reduction"
+            "hun" : "felveszik az egyetemre",
+            "en" : "get into university"
         },
         {
-            "hun": "költöztetés, költözés",
-            "en": "removal"
+            "hun" : "egyetemet végzett, diplomás",
+            "en" : "graduate from university"
         },
         {
-            "hun": "lakást bérel valakitől",
-            "en": "rent a flat from sb"
+            "hun" : "kitüntetéssel végez",
+            "en" : "graduate with honours"
         },
         {
-            "hun": "lakást ad bérbe valakinek",
-            "en": "rent a flat to sb"
+            "hun" : "Politológiát tanulok.",
+            "en" : "I'm doing Political Science."
         },
         {
-            "hun": "vidéki helyszín",
-            "en": "rural site"
+            "hun" : "Harmadéves joghallgató vagyok.",
+            "en" : "I'm in the third year of law school."
         },
         {
-            "hun": "megosztja a szobát",
-            "en": "share a room"
+            "hun" : "Harmadéves orvostanhallgató vagyok.",
+            "en" : "I'm in the third year of medical school."
         },
         {
-            "hun": "aláírja a bérleti szerződést",
-            "en": "sign a lease"
+            "hun" : "egy kézműves mesterséget tanul",
+            "en" : "learn a craft"
         },
         {
-            "hun": "jelzáloghitelt vesz igénybe",
-            "en": "take out a mortgage"
+            "hun" : "előadás",
+            "en" : "lecture"
         },
         {
-            "hun": "kiviszi a szemetet",
-            "en": "take the rubbish out"
+            "hun" : "szeminárium",
+            "en" : "seminar"
         },
         {
-            "hun": "bérlő, lakó",
-            "en": "tenant"
+            "hun" : "konzultáció",
+            "en" : "tutorial"
         },
         {
-            "hun": "Van egy iskola a környéken",
-            "en": "There is a school in the neighbourhood"
+            "hun" : "műhelymunka",
+            "en" : "workshop"
         },
         {
-            "hun": "építés alatti",
-            "en": "under construction"
+            "hun" : "élethosszig tartó tanulás",
+            "en" : "lifelong learning"
         },
         {
-            "hun": "városi",
-            "en": "urban"
+            "hun" : "MA (bölcsész mesterfokozatú diploma)",
+            "en" : "MA (Masters of Arts degree)"
         },
         {
-            "hun": "Tavaly újíttattuk fel a házunkat.",
-            "en": "We had our house renovated / done up last year."
+            "hun" : "megfelel a követelményeknek",
+            "en" : "meet the requirements"
+        },
+        {
+            "hun" : "PhD (doktori fokozat)",
+            "en" : "PhD (doctorate degree)"
+        },
+        {
+            "hun" : "egyetemi tanár",
+            "en" : "professor"
+        },
+        {
+            "hun" : "adjunktus",
+            "en" : "lecturer"
+        },
+        {
+            "hun" : "órákat biztosít",
+            "en" : "provide lessons"
+        },
+        {
+            "hun" : "tantárgyakat kínál fel",
+            "en" : "offer classes"
+        },
+        {
+            "hun" : "kutatási anyag",
+            "en" : "research paper"
+        },
+        {
+            "hun" : "benyújt (egy esszét)",
+            "en" : "submit (an essay)"
+        },
+        {
+            "hun" : "szakdolgozat",
+            "en" : "thesis"
+        },
+        {
+            "hun" : "értekezés",
+            "en" : "dissertation"
+        },
+        {
+            "hun" : "tandíj",
+            "en" : "tuition"
+        },
+        {
+            "hun" : "egyetemi díjak",
+            "en" : "university fees"
+        },
+        {
+            "hun" : "egyetemi tanulmányok",
+            "en" : "undergraduate studies"
+        },
+        {
+            "hun" : "posztgraduális tanulmányok",
+            "en" : "postgraduate studies"
+        },
+        {
+            "hun" : "elnyer egy ösztöndíjat",
+            "en" : "win a scholarship"
+        },
+        {
+            "hun" : "megpályázik egy ösztöndíjat",
+            "en" : "apply for a scholarship"
+        },
+        {
+            "hun" : "megkap egy ösztöndíjat",
+            "en" : "get a scholarship"
+        },
+        {
+            "hun" : "kötekedő, zsarnok, erőszakos, verekedő, terrorizáló egyén",
+            "en" : "bully"
+        },
+        {
+            "hun" : "az erőszak különböző formái",
+            "en" : "different forms of aggression"
+        },
+        {
+            "hun" : "testi és lelki erőszak, bántalmazás",
+            "en" : "physical and verbal abuse"
+        },
+        {
+            "hun" : "áldozat",
+            "en" : "victim"
+        },
+        {
+            "hun" : "megszakít valamiben",
+            "en" : "break up"
+        },
+        {
+            "hun" : "visszavon valamiben",
+            "en" : "go back"
+        },
+        {
+            "hun" : "felfrissíti a tudását valamiben",
+            "en" : "brush up on"
+        },
+        {
+            "hun" : "felzárkózik",
+            "en" : "catch up"
+        },
+        {
+            "hun" : "lemorzsolódik",
+            "en" : "drop out"
+        },
+        {
+            "hun" : "lemarad",
+            "en" : "fall behind"
+        },
+        {
+            "hun" : "benyújt, bead",
+            "en" : "hand in"
+        },
+        {
+            "hun" : "kioszt",
+            "en" : "hand out"
+        },
+        {
+            "hun" : "lefirkant",
+            "en" : "jot down"
+        },
+        {
+            "hun" : "lejegyez",
+            "en" : "scribble down"
+        },
+        {
+            "hun" : "lépést tart",
+            "en" : "keep up"
+        },
+        {
+            "hun" : "szakosodik valamire",
+            "en" : "major in"
+        },
+        {
+            "hun" : "főtárgynak választ valamit",
+            "en" : "major in"
+        },
+        {
+            "hun" : "elmerül valamiben",
+            "en" : "pore over"
+        },
+        {
+            "hun" : "figyelmét összpontosítja valamire",
+            "en" : "pore over"
+        },
+        {
+            "hun" : "könnyedén, csont nélkül átmegy a vizsgán",
+            "en" : "sail through"
+        },
+        {
+            "hun" : "átcsúszik",
+            "en" : "scrape through"
+        },
+        {
+            "hun" : "feliratkozik",
+            "en" : "sign up"
+        },
+        {
+            "hun" : "felületesen átfut",
+            "en" : "skim through"
+        },
+        {
+            "hun" : "összefoglal",
+            "en" : "sum up"
+        },
+        {
+            "hun" : "leszid valakit",
+            "en" : "tell sb off"
+        },
+        {
+            "hun" : "feszült valami miatt",
+            "en" : "anxious about"
+        },
+        {
+            "hun" : "[?] valamit",
+            "en" : "bored with"
+        },
+        {
+            "hun" : "kíváncsi valamire",
+            "en" : "curious about"
+        },
+        {
+            "hun" : "kiváló valamiben",
+            "en" : "excellent at"
+        },
+        {
+            "hun" : "szeret valamit, rajong valamiért",
+            "en" : "(be) fond of"
+        },
+        {
+            "hun" : "ügyes valamiben",
+            "en" : "good at"
+        },
+        {
+            "hun" : "reménytelen valamiben",
+            "en" : "hopeless at"
+        },
+        {
+            "hun" : "elkésik valahonnan",
+            "en" : "(be) late for"
+        },
+        {
+            "hun" : "izgul valamiért, ideges valami miatt",
+            "en" : "nervous about"
+        },
+        {
+            "hun" : "türelmes valakivel",
+            "en" : "patient with"
+        },
+        {
+            "hun" : "örül valaminek, elégedett valamivel",
+            "en" : "pleased with"
+        },
+        {
+            "hun" : "jártas valamiben",
+            "en" : "proficient at"
+        },
+        {
+            "hun" : "képesítése van valamire",
+            "en" : "qualified for"
+        },
+        {
+            "hun" : "rossz valamiben",
+            "en" : "terrible at"
+        },
+        {
+            "hun" : "[?] valamit",
+            "en" : "tired of"
+        },
+        {
+            "hun" : "hasznos valamire",
+            "en" : "useful for"
+        },
+        {
+            "hun" : "aggódik valami miatt",
+            "en" : "worried about"
+        },
+        {
+            "hun" : "téved, nincs igaza valamiben",
+            "en" : "(be) wrong about"
         }
     ]
 }
